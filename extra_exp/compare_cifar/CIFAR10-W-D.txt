@@ -1,0 +1,5 @@
+2025-01-26 03:02:24	Param:1.6519M	Best Acc:96.94	Scale-D:4-W:2	Index:20
+2025-01-26 07:27:51	Param:2.2982M	Best Acc:97.23	Scale-D:4-W:2.5	Index:20
+2025-01-26 11:45:08	Param:1.8615M	Best Acc:96.77	Scale-D:5-W:2	Index:20
+2025-01-26 16:29:57	Param:2.5794M	Best Acc:97.10	Scale-D:5-W:2.5	Index:20
+--------------------
