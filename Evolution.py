@@ -389,9 +389,9 @@ class Population():
 
 
 if __name__ == '__main__':
-    opt = myOption(data_dir="data",dataset='CIFAR100',num_workers=4,
+    opt = myOption(data_dir="data",dataset='CIFAR10',num_workers=4,
             epochs=200,
-            num_classes =100,
+            num_classes =10,
             optimizer = 'sgd',
             batch_size = 256,
             augmentation = True,
@@ -408,7 +408,8 @@ if __name__ == '__main__':
             label_smoothing = False,
             lr_stage_list = [60,120,160],
             warmup = 1,
-            device="cuda:0",
+            # device="cuda:0",
+            device="cpu",
             magic_number = 36,
             is_diffuse = False,
             proxy = "zen"
